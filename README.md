@@ -51,6 +51,10 @@
 
 ## 托管 AI中转站
 
+### Kunavo
+
+- **[Kunavo](https://kunavo.com/)**：独立托管的 OpenAI 兼容 API 网关，采用预付余额、按使用量计费；提供逐 key 用量查询和费用 CSV 导出。公开接入文档见 [快速开始](https://kunavo.com/docs/quickstart)，当前价格与限制以官网为准。
+
 ### NiceAI
 
 - 官网：https://niceai.dev/
