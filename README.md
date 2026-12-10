@@ -70,6 +70,15 @@
 - [Cursor / Claude Code / Cherry Studio 教程](https://github.com/YOUR_GITHUB_USERNAME/cursor-claude-code-ai-api-setup)（创建后改成真实地址）
 - [OpenAI 兼容 API 示例](https://github.com/YOUR_GITHUB_USERNAME/openai-compatible-api-examples)
 
+### YisamaAPI
+
+- [官网](https://api.yisama.asia/)：第三方托管多模型 API 网关，提供文本、图像和视频模型接口。
+- 兼容 OpenAI 接口，SDK 的 `base_url` 为 `https://api.yisama.asia/v1`。
+- 官网提供[公开模型列表与价目](https://api.yisama.asia/pricing)，按模型及分组按量计费，同一模型在不同分组的价格可能不同。
+- 支持自定义充值金额，可按需求充值。
+- 新用户注册赠送 1 美元站内额度，登录后可每日签到领取额度。
+- 接入示例见[使用文档](https://ocnakk5bgrbz.feishu.cn/wiki/HZE0wQ5pBiJunZk9HKqcliTOnj2)。
+
 ## 使用前请自己核对
 
 1. 价目是否公开、计费单位是美元还是人民币。
