@@ -70,6 +70,13 @@
 - [Cursor / Claude Code / Cherry Studio 教程](https://github.com/YOUR_GITHUB_USERNAME/cursor-claude-code-ai-api-setup)（创建后改成真实地址）
 - [OpenAI 兼容 API 示例](https://github.com/YOUR_GITHUB_USERNAME/openai-compatible-api-examples)
 
+### iAgent
+
+- 官网：[iAgent](https://ai.iagent.dev/)（托管 API 网关）
+- [Codex](https://ai.iagent.dev/docs/codex) 走 OpenAI Responses，API Base 为 `https://ai.iagent.dev/v1`。
+- [Claude Code](https://ai.iagent.dev/docs/claude-code) 使用 Anthropic Messages，标准分组的 Base URL 为 `https://ai.iagent.dev`。
+- [计费说明](https://ai.iagent.dev/docs/billing)列出用量和扣费的核对方式，具体模型与分组价格登录后查看。
+
 ## 使用前请自己核对
 
 1. 价目是否公开、计费单位是美元还是人民币。
