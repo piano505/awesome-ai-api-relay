@@ -70,6 +70,14 @@
 - [Cursor / Claude Code / Cherry Studio 教程](https://github.com/YOUR_GITHUB_USERNAME/cursor-claude-code-ai-api-setup)（创建后改成真实地址）
 - [OpenAI 兼容 API 示例](https://github.com/YOUR_GITHUB_USERNAME/openai-compatible-api-examples)
 
+### MixAI
+
+- 官网：https://imixai.xyz/
+- OpenAI 兼容客户端的 `base_url`：`https://imixai.xyz/v1`
+- 接口：`POST /v1/chat/completions`，部分模型还支持 `POST /v1/messages` 或 Gemini 的 `generateContent`。
+- 模型示例：`gpt-5.4`、`claude-sonnet-4-6`、`gemini-3.8-flash`。
+- 价目：[公开价格页](https://imixai.xyz/pricing)。按模型及分组计费，支持的请求格式见[模型目录](https://imixai.xyz/api/pricing)中的 `supported_endpoint_types`。
+
 ## 使用前请自己核对
 
 1. 价目是否公开、计费单位是美元还是人民币。
