@@ -46,6 +46,7 @@
 - **[one-api](https://github.com/songquanpeng/one-api)**：中文社区常用的自建 AI中转站 / OpenAI 兼容网关。
 - **[new-api](https://github.com/QuantumNous/new-api)**：在 one-api 方向上继续维护的自建网关，同样提供 OpenAI 兼容接口。
 - **[Bifrost](https://docs.getbifrost.ai/)**：开源网关，强调自建控制与故障转移。
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)**：MIT 协议的开源自托管 AI API 网关 / Token 中转站系统（Go + React），兼容 OpenAI 与 Anthropic 接口并支持跨协议转换，提供多上游密钥池与自动故障转移、按模型/分组/客户倍率计费与预付余额冻结结算、RPM/TPM 限流，支持 Docker 一键部署。官网 https://ai.dtok.io ，文档 https://docs.ai.dtok.io 。
 
 自建适合已经有官方 Key、需要数据或成本留在自己基础设施里的团队。它不是「免费用别人的模型」。
 
