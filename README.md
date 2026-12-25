@@ -70,6 +70,13 @@
 - [Cursor / Claude Code / Cherry Studio 教程](https://github.com/YOUR_GITHUB_USERNAME/cursor-claude-code-ai-api-setup)（创建后改成真实地址）
 - [OpenAI 兼容 API 示例](https://github.com/YOUR_GITHUB_USERNAME/openai-compatible-api-examples)
 
+### Teapot Router
+
+- **[Teapot Router](https://teapotrouter.com/zh/)**：独立托管的 AI API 网关，提供 OpenAI 与 Anthropic 兼容入口，支持 Claude Code 和 Codex 类工作流；按量预充值，最低 $3，余额永不过期，剩余付费余额可按退款政策申请退款（促销赠额不退）。
+- 新账号注册后 48 小时内，符合条件者可参加一次首充抽奖；当前加赠档位为 20% / 30% / 40% / 50% / 60%，具体概率、上限和有效期以账户实时券面为准。
+- 可先看[茶壶画室](https://teapotrouter.com/zh/teapot-studio)持续定时更新的模型绘画作品，再到[模型实验室](https://teapotrouter.com/zh/demo/model-lab)查看样例；真实运行需要账户、API Key 和可用余额。
+- 运营者披露：该条目由 Teapot Router 运营者提交；请以官网实时价格、模型清单和条款为准。
+
 ## 使用前请自己核对
 
 1. 价目是否公开、计费单位是美元还是人民币。
