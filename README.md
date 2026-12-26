@@ -51,6 +51,7 @@
 
 ## 托管 AI中转站
 
+- **[I Code Easy（ICE）](https://icodeeasy.ai/)**：按量计费的托管网关。[公开文档](https://icodeeasy.ai/docs/)列出 OpenAI Chat Completions、Responses 和 Anthropic Messages 的请求格式及示例。
 ### NiceAI
 
 - 官网：https://niceai.dev/
